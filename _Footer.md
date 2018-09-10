@@ -1,0 +1,1 @@
+2、如何将github上的项目，下载到本地 a.在本地新建一个文件夹，例如demo b.打开gitbath命令窗口，切换到demo目录底下 $ cd /H/杭州蜗牛/学习笔记项目/LearnNotes c.git init 创建git仓库 d.克隆项目 git clone https://github.com/jiayingwork/LearnNotes.git
